@@ -29,7 +29,7 @@ def search_expenses(category):
             print(match)
     else:
         print("No expenses found for that category.")
-# Interactive menu for Student B's part
+        
 def menu():
     while True:
         print("\n Menu:")
